@@ -1,0 +1,14 @@
+[
+  {
+    "type": "selenium",
+    "url": "https://example.com/articles",
+    "item_selector": ".post",
+    "fields": {
+      "id": "@data-id",
+      "title": ".title",
+      "summary": ".summary"
+    },
+    "headless": true,
+    "scroll_times": 2
+  }
+]

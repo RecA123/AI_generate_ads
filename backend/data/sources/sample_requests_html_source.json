@@ -1,0 +1,13 @@
+[
+  {
+    "type": "requests-html",
+    "url": "https://example.com/articles",
+    "item_selector": ".post",
+    "fields": {
+      "id": "@data-id",
+      "title": ".title",
+      "summary": ".summary"
+    },
+    "render": false
+  }
+]

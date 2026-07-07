@@ -1,0 +1,16 @@
+[
+  {
+    "id": "s1",
+    "title": "本地示例热点：绿色出行倡导",
+    "platform": "微博",
+    "exposure": 30000,
+    "interaction_rate": 0.06,
+    "audience_match": 0.6,
+    "ltv_cac": 0.3,
+    "brand_fit": 0.5,
+    "mainstream_alignment": 0.95,
+    "social_impact": 0.9,
+    "emotional_resonance": 0.7,
+    "summary": "呼吁低碳出行，倡导绿色生活方式。"
+  }
+]
